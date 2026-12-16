@@ -9,61 +9,63 @@ cv:
       username: carvalinh0
   sections:
     Sobre mim:
-      - Desenvolvedor Back-End e estudante de Ciência da Computação na FIAP,
-        focado em entregar soluções tecnológicas que geram impacto real para o
-        negócio. Tenho forte atuação com TypeScript, Node.js e Python, unindo a
-        visão de produto com boas práticas de engenharia de software como
-        arquitetura de software e testes unitários.
+      - Desenvolvedor Back-End e estudante de Ciência da Computação na FIAP, focado em
+        soluções que geram impacto real para o negócio. Tenho inglês intermediário-avançado (B2) e atuo com TypeScript, Node.js/Bun,
+        Rust e Python, com arquitetura em camadas, testes automatizados e desenvolvimento
+        assistido por agentes de IA.
     Experiência:
       - company: FIAP
-        position: Community Manager
+        position: Desenvolvedor & Community Manager
         start_date: 2025-06
         end_date: present
-        location: Remote
+        location: Remoto
         highlights:
-          - "Desenvolvimento de Automações (TypeScript + JavaScript): Identifiquei um alto volume de trabalho manual na gestão de eventos da equipe. Desenvolvi uma integração completa ponta a ponta utilizando TypeScript e Node.js, permitindo a criação e gestão automatizada de eventos com apenas um clique. A solução eliminou o trabalho manual de entrada de dados e economizou 57 horas mensais de trabalho operacional."
-          - "Desenvolvimento de Plataforma de Gestão (React + AWS Serverless + TypeScript): Desenvolvi um site ponta a ponta focado na automação de registro de horas dos professores. Projetei a interface de cadastro e criei o backend para a geração automatizada de relatórios de pagamentos, eliminando erros manuais de cálculo e reduzindo o tempo de cadastro e fechamento da folha de pagamentos pela equipe responsável."
-          - "Desenvolvimento de Bot (TypeScript + Prisma + Bun): Desenvolvi um bot corporativo para a automação de fluxos operacionais da equipe de CMs (Community Managers) da Pós Tech. Implementei o projeto em TypeScript no ecossistema Bun, com Prisma ORM, controle de migrations e arquitetura de camadas. A solução eliminou múltiplos processos manuais recorrentes da equipe e garantiu alta manutenibilidade do código para futuras features."
+          - "Automação de cadastro de lives (TypeScript + Bun + Zod): o cadastro de eventos da equipe exigia muito trabalho manual. Para automatizá-lo, desenvolvi uma integração ponta a ponta com Zoom, Google Agenda e Discord, com validação de dados e rollback automático em caso de falha. O cadastro passou a ser feito com um clique, economizando 57 horas mensais."
+          - "Bot corporativo para Discord (TypeScript + Discord.js + PostgreSQL): a equipe de CMs da Pós Tech repetia manualmente rotinas de turmas, eventos e enquetes. Criei um bot com comandos, webhooks, tarefas agendadas e migrations com Drizzle ORM, que eliminou múltiplos processos manuais recorrentes. Hoje está em 26 servidores, que somam mais de 20 mil alunos."
+          - "Migração de fluxos n8n para serviços próprios (Bun + Docker): para levar para código o cadastro de lives e o relatório de NPS, criei serviços com testes automatizados, um gerenciador central de credenciais (OAuth do Google e Zoom) e o envio quinzenal de um dashboard de NPS por e-mail, orquestrados com Docker Compose e Cloudflare Tunnel."
+          - "Plataforma de registro de horas (React + AWS Serverless + TypeScript): o registro de horas dos professores e o fechamento de pagamentos estavam sujeitos a erros de cálculo. Desenvolvi a interface e o back-end que gera os relatórios de pagamento, eliminando os erros manuais e reduzindo o tempo de cadastro e fechamento."
+    Projetos:
+      - title: "[Envy — gerenciador de segredos para projetos (Rust)](https://github.com/carvalinh0/envy)"
+        summary: "CLI que mantém valores do .env em um cofre criptografado, com validação de tipos e servidor para times com criptografia ponta a ponta. Publicado no crates.io, com revisão de segurança conduzida por mim e decisões de arquitetura registradas em ADRs."
+        authors: []
+      - title: "[Spacejunk — analisador de uso de disco (Rust)](https://github.com/carvalinh0/spacejunk)"
+        summary: "Aplicação de terminal que exibe o uso do disco em tempo real, distribuída via crates.io e Microsoft Store. Desenvolvida com agentes de IA: defini requisitos, como varredura em tempo real, e conduzi a publicação."
+        authors: []
+      - title: "[Spectrack — monitor de desempenho para Windows (Rust)](https://github.com/carvalinh0/spectrack)"
+        summary: "Overlay de FPS, frame times e sensores de CPU/GPU sem injeção no processo do jogo, com instalador próprio. Desenvolvido com agentes de IA."
+        authors: []
+      - title: "[IA para reconhecimento de dígitos escritos à mão](https://github.com/carvalinh0/handwrite-digit-recognition)"
+        authors: []
     Formação acadêmica:
       - institution: FIAP
-        area: Ciências da Computação
+        area: Ciência da Computação
         degree: Bacharelado
         start_date: 2025-02
         end_date: present
         location: Semi-presencial, Paulista
     Habilidades:
       - label: Linguagens de Programação
-        details: TypeScript, NodeJS, Python
+        details: TypeScript, Python, Rust
       - label: Runtimes & Frameworks
         details: Node.js, Bun, Express, Discord.js, React
       - label: Engenharia de Software
         details: Arquitetura em Camadas, Testes Unitários e REST API
       - label: Infraestrutura & DevOps
-        details: Docker, Docker Compose, CI/CD, AWS Serverless
-      - label: IoT & Eletrônica
-        details: ESP32, Microcontroladores, Integração de Sensores
+        details: Docker, Docker Compose, GitHub Actions (CI/CD), AWS Serverless, Cloudflare Tunnel
       - label: Bancos de dados e ORMs
-        details: MySQL, Postgres e Prisma
-      - label: Idiomas
-        details: Inglês (B2), Mandarim (A1)
+        details: PostgreSQL, MySQL, SQLite, Drizzle, Prisma
+    Idiomas:
+      - bullet: "Inglês: intermediário-avançado (B2)"
+      - bullet: "Mandarim: básico (A1)"
     Voluntariado:
       - name: Voluntário do Rotary International (Intercâmbio)
-        summary: Durante o período de intercâmbio no México e em Taiwan, eu estive estudando espanhol e mandarim além de realizar trabalhos voluntários para causas sociais e conhecer novas pessoas e culturas.
+        summary: "Intercâmbio no México e em Taiwan: estudo de espanhol e mandarim e trabalho voluntário em causas sociais."
         start_date: 2023-08
         end_date: 2024-10
-      - name: Trainee do Rotex São Paulo
-        summary: O Rotex é uma organização internacional formada por jovens que já participaram do Programa de Intercâmbio da Juventude do Rotary (rebounds). Eles atuam como voluntários para auxiliar no funcionamento do intercâmbio, focando em dar suporte aos intercambistas que estão no país.
+      - name: Membro do Rotex 4563
+        summary: Suporte voluntário a intercambistas do Programa de Intercâmbio da Juventude do Rotary no Brasil.
         start_date: 2026-02
         end_date: present
-    Projetos:
-      - title: IA para reconhecimento de digitos escritos a mão
-        date: "2026"
-        url: https://github.com/carvalinh0/handwrite-digit-recognition
-        authors: []
-      - title: Cliente não oficial do Youtube Music com integração com Discord e ferramentas de livestreams
-        date: "2025"
-        url: https://github.com/carvalinh0/youtube-music
-        authors: [] 
 locale:
   language: portuguese
   last_updated: Última atualização em
@@ -154,9 +156,9 @@ design:
     photo_position: left
     photo_space_left: 0.4cm
     photo_space_right: 0.4cm
-    space_below_name: 0.7cm
-    space_below_headline: 0.7cm
-    space_below_connections: 0.7cm
+    space_below_name: 0.4cm
+    space_below_headline: 0.4cm
+    space_below_connections: 0.4cm
     connections:
       phone_number_format: national
       hyperlink: true
@@ -167,11 +169,11 @@ design:
   section_titles:
     type: with_full_line
     line_thickness: 0.5pt
-    space_above: 0.5cm
-    space_below: 0.3cm
+    space_above: 0.3cm
+    space_below: 0.2cm
   sections:
     allow_page_break: true
-    space_between_regular_entries: 0.42cm
+    space_between_regular_entries: 0.22cm
     space_between_text_based_entries: 0.15cm
     show_time_spans_in: []
   entries:
