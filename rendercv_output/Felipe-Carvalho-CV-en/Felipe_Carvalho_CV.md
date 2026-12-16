@@ -7,18 +7,43 @@
 
 
 # About Me
-Back-End Developer and Computer Science student at FIAP, focused on delivering technology solutions that drive real business impact. I have strong experience with TypeScript, Node.js, and Python, combining product vision with software engineering best practices such as software architecture and unit testing.
+Back-End Developer and Computer Science student at FIAP, focused on solutions that drive real business impact. I have upper-intermediate English (B2) and work with TypeScript, Node.js/Bun, Rust and Python, using layered architecture, automated testing and AI-agent-assisted development.
 
 # Experience
-## **Community Manager**, FIAP -- Remote
+## **Developer & Community Manager**, FIAP -- Remote
 
 Jun 2025 – present
 
-- Automation Development (TypeScript + JavaScript): Identified a high volume of manual work in event management for the team. Developed an end-to-end integration using TypeScript and Node.js, enabling automated event creation and management with a single click. The solution eliminated manual data entry and saved 57 hours of monthly operational work.
+- Live event registration automation (TypeScript + Bun + Zod): registering the team's events took heavy manual work. To automate it, I built an end-to-end integration with Zoom, Google Calendar and Discord, with input validation and automatic rollback on failure. Registration became a single click, saving 57 hours per month.
 
-- Management Platform Development (React + AWS Serverless + TypeScript): Built an end-to-end web application focused on automating professor hour registration. Designed the registration interface and created the backend for automated payroll report generation, eliminating manual calculation errors and reducing registration and payroll processing time for the responsible team.
+- Corporate Discord bot (TypeScript + Discord.js + PostgreSQL): the Pós Tech community team repeated class, event and poll routines by hand. I built a bot with commands, webhooks, scheduled jobs and Drizzle ORM migrations that eliminated multiple recurring manual processes. It now runs on 26 servers with over 20,000 students combined.
 
-- Bot Development (TypeScript + Prisma + Bun): Developed a corporate bot to automate operational workflows for the Pós Tech Community Management team. Implemented the project in TypeScript within the Bun ecosystem using Prisma ORM, migration control, and layered architecture. The solution eliminated multiple recurring manual processes and ensured high code maintainability for future features.
+- Migration from n8n workflows to in-house services (Bun + Docker): to move event registration and NPS reporting into code, I built services with automated tests, a central credential manager (Google OAuth and Zoom) and a twice-monthly NPS dashboard sent by email, orchestrated with Docker Compose and Cloudflare Tunnel.
+
+- Hour logging platform (React + AWS Serverless + TypeScript): professor hour registration and payroll closing were prone to calculation errors. I built the interface and the back-end that generates payroll reports, eliminating manual errors and reducing registration and closing time.
+
+
+
+# Projects
+## **[Envy — secrets manager for projects (Rust)](https://github.com/carvalinh0/envy)**
+
+CLI that keeps .env values in an encrypted vault, with type validation and an end-to-end encrypted team server. Published on crates.io, with a security review I led and architecture decisions recorded as ADRs.
+
+
+
+## **[Spacejunk — disk usage analyzer (Rust)](https://github.com/carvalinh0/spacejunk)**
+
+Terminal app showing disk usage live, distributed through crates.io and the Microsoft Store. Built with AI agents: I defined requirements, such as live scanning, and led the publishing.
+
+
+
+## **[Spectrack — Windows performance monitor (Rust)](https://github.com/carvalinh0/spectrack)**
+
+Overlay for FPS, frame times and CPU/GPU sensors with no injection into the game process, with its own installer. Built with AI agents.
+
+
+
+## **[AI for Handwritten Digit Recognition](https://github.com/carvalinh0/handwrite-digit-recognition)**
 
 
 
@@ -29,54 +54,34 @@ Feb 2025 – present
 
 
 # Skills
-**Programming Languages:** TypeScript, NodeJS, Python
+**Programming Languages:** TypeScript, Python, Rust
 
 **Runtimes & Frameworks:** Node.js, Bun, Express, Discord.js, React
 
 **Software Engineering:** Layered Architecture, Unit Testing, REST API
 
-**Infrastructure & DevOps:** Docker, Docker Compose, CI/CD, AWS Serverless
+**Infrastructure & DevOps:** Docker, Docker Compose, GitHub Actions (CI/CD), AWS Serverless, Cloudflare Tunnel
 
-**IoT & Electronics:** ESP32, Microcontrollers, Sensor Integration
+**Databases & ORMs:** PostgreSQL, MySQL, SQLite, Drizzle, Prisma
 
-**Databases & ORMs:** MySQL, Postgres, Prisma
+# Languages
+- English: upper-intermediate (B2)
 
-**Languages:** English (B2), Mandarin (A1)
+- Mandarin: beginner (A1)
 
 # Volunteering
 ## **Rotary International Volunteer (Exchange Program)**
 
 Aug 2023 – Oct 2024
 
-During my exchange program in Mexico and Taiwan, I studied Spanish and Mandarin while engaging in volunteer work for social causes and connecting with diverse cultures and people.
+Exchange program in Mexico and Taiwan: studied Spanish and Mandarin and volunteered for social causes.
 
 
 
-## **Rotex São Paulo Trainee**
+## **Rotex 4563 Member**
 
 Feb 2026 – present
 
-Rotex is an international organization of young individuals who have participated in the Rotary Youth Exchange Program (rebounds). Members volunteer to assist exchange operations, focusing on supporting inbound exchange students in the country.
-
-
-
-# Projects
-## **AI for Handwritten Digit Recognition**
-
-Jan 2026
-
-
-
-[github.com/carvalinh0/handwrite-digit-recognition](https://github.com/carvalinh0/handwrite-digit-recognition)
-
-
-
-## **Unofficial YouTube Music Client with Discord Integration and Livestream Tools**
-
-Jan 2025
-
-
-
-[github.com/carvalinh0/youtube-music](https://github.com/carvalinh0/youtube-music)
+Volunteer support for inbound students of the Rotary Youth Exchange Program in Brazil.
 
 

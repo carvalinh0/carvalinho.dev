@@ -6,7 +6,7 @@
   name: "Felipe Carvalho",
   title: "Felipe Carvalho - CV",
   footer: context { [#emph[Felipe Carvalho -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Última atualização em Out 2026] ],
+  top-note: [ #emph[Última atualização em Dez 2026] ],
   locale-catalog-language: "pt",
   text-direction: ltr,
   page-size: "a4",
@@ -49,9 +49,9 @@
   links-show-external-link-icon: false,
   header-alignment: center,
   header-photo-width: 3.5cm,
-  header-space-below-name: 0.7cm,
-  header-space-below-headline: 0.7cm,
-  header-space-below-connections: 0.7cm,
+  header-space-below-name: 0.4cm,
+  header-space-below-headline: 0.4cm,
+  header-space-below-connections: 0.4cm,
   header-connections-hyperlink: true,
   header-connections-show-icons: false,
   header-connections-display-urls-instead-of-usernames: true,
@@ -59,11 +59,11 @@
   header-connections-space-between-connections: 0.5cm,
   section-titles-type: "with_full_line",
   section-titles-line-thickness: 0.5pt,
-  section-titles-space-above: 0.5cm,
-  section-titles-space-below: 0.3cm,
+  section-titles-space-above: 0.3cm,
+  section-titles-space-below: 0.2cm,
   sections-allow-page-break: true,
   sections-space-between-text-based-entries: 0.15cm,
-  sections-space-between-regular-entries: 0.42cm,
+  sections-space-between-regular-entries: 0.22cm,
   entries-date-and-location-width: 4.15cm,
   entries-side-space: 0cm,
   entries-space-between-columns: 0.1cm,
@@ -80,8 +80,8 @@
   entries-highlights-space-between-bullet-and-text: 0.3em,
   date: datetime(
     year: 2026,
-    month: 10,
-    day: 1,
+    month: 12,
+    day: 16,
   ),
 )
 
@@ -98,13 +98,13 @@
 
 == Sobre mim
 
-Desenvolvedor Back-End e estudante de Ciência da Computação na FIAP, focado em entregar soluções tecnológicas que geram impacto real para o negócio. Tenho forte atuação com TypeScript, Node.js e Python, unindo a visão de produto com boas práticas de engenharia de software como arquitetura de software e testes unitários.
+Desenvolvedor Back-End e estudante de Ciência da Computação na FIAP, focado em soluções que geram impacto real para o negócio. Tenho inglês intermediário-avançado (B2) e atuo com TypeScript, Node.js\/Bun, Rust e Python, com arquitetura em camadas, testes automatizados e desenvolvimento assistido por agentes de IA.
 
 == Experiência
 
 #regular-entry(
   [
-    #strong[Community Manager], FIAP -- Remote
+    #strong[Desenvolvedor & Community Manager], FIAP -- Remoto
 
   ],
   [
@@ -112,12 +112,66 @@ Desenvolvedor Back-End e estudante de Ciência da Computação na FIAP, focado e
 
   ],
   main-column-second-row: [
-    - Desenvolvimento de Automações (TypeScript + JavaScript): Identifiquei um alto volume de trabalho manual na gestão de eventos da equipe. Desenvolvi uma integração completa ponta a ponta utilizando TypeScript e Node.js, permitindo a criação e gestão automatizada de eventos com apenas um clique. A solução eliminou o trabalho manual de entrada de dados e economizou 57 horas mensais de trabalho operacional.
+    - Automação de cadastro de lives (TypeScript + Bun + Zod): o cadastro de eventos da equipe exigia muito trabalho manual. Para automatizá-lo, desenvolvi uma integração ponta a ponta com Zoom, Google Agenda e Discord, com validação de dados e rollback automático em caso de falha. O cadastro passou a ser feito com um clique, economizando 57 horas mensais.
 
-    - Desenvolvimento de Plataforma de Gestão (React + AWS Serverless + TypeScript): Desenvolvi um site ponta a ponta focado na automação de registro de horas dos professores. Projetei a interface de cadastro e criei o backend para a geração automatizada de relatórios de pagamentos, eliminando erros manuais de cálculo e reduzindo o tempo de cadastro e fechamento da folha de pagamentos pela equipe responsável.
+    - Bot corporativo para Discord (TypeScript + Discord.js + PostgreSQL): a equipe de CMs da Pós Tech repetia manualmente rotinas de turmas, eventos e enquetes. Criei um bot com comandos, webhooks, tarefas agendadas e migrations com Drizzle ORM, que eliminou múltiplos processos manuais recorrentes. Hoje está em 26 servidores, que somam mais de 20 mil alunos.
 
-    - Desenvolvimento de Bot (TypeScript + Prisma + Bun): Desenvolvi um bot corporativo para a automação de fluxos operacionais da equipe de CMs (Community Managers) da Pós Tech. Implementei o projeto em TypeScript no ecossistema Bun, com Prisma ORM, controle de migrations e arquitetura de camadas. A solução eliminou múltiplos processos manuais recorrentes da equipe e garantiu alta manutenibilidade do código para futuras features.
+    - Migração de fluxos n8n para serviços próprios (Bun + Docker): para levar para código o cadastro de lives e o relatório de NPS, criei serviços com testes automatizados, um gerenciador central de credenciais (OAuth do Google e Zoom) e o envio quinzenal de um dashboard de NPS por e-mail, orquestrados com Docker Compose e Cloudflare Tunnel.
 
+    - Plataforma de registro de horas (React + AWS Serverless + TypeScript): o registro de horas dos professores e o fechamento de pagamentos estavam sujeitos a erros de cálculo. Desenvolvi a interface e o back-end que gera os relatórios de pagamento, eliminando os erros manuais e reduzindo o tempo de cadastro e fechamento.
+
+  ],
+)
+
+== Projetos
+
+  #regular-entry(
+  [
+    #strong[#link("https://github.com/carvalinh0/envy")[Envy — gerenciador de segredos para projetos (Rust)]]
+
+  ],
+  [
+  ],
+  main-column-second-row: [
+    #summary[CLI que mantém valores do .env em um cofre criptografado, com validação de tipos e servidor para times com criptografia ponta a ponta. Publicado no crates.io, com revisão de segurança conduzida por mim e decisões de arquitetura registradas em ADRs.]
+
+  ],
+)
+
+  #regular-entry(
+  [
+    #strong[#link("https://github.com/carvalinh0/spacejunk")[Spacejunk — analisador de uso de disco (Rust)]]
+
+  ],
+  [
+  ],
+  main-column-second-row: [
+    #summary[Aplicação de terminal que exibe o uso do disco em tempo real, distribuída via crates.io e Microsoft Store. Desenvolvida com agentes de IA: defini requisitos, como varredura em tempo real, e conduzi a publicação.]
+
+  ],
+)
+
+  #regular-entry(
+  [
+    #strong[#link("https://github.com/carvalinh0/spectrack")[Spectrack — monitor de desempenho para Windows (Rust)]]
+
+  ],
+  [
+  ],
+  main-column-second-row: [
+    #summary[Overlay de FPS, frame times e sensores de CPU\/GPU sem injeção no processo do jogo, com instalador próprio. Desenvolvido com agentes de IA.]
+
+  ],
+)
+
+  #regular-entry(
+  [
+    #strong[#link("https://github.com/carvalinh0/handwrite-digit-recognition")[IA para reconhecimento de dígitos escritos à mão]]
+
+  ],
+  [
+  ],
+  main-column-second-row: [
   ],
 )
 
@@ -125,7 +179,7 @@ Desenvolvedor Back-End e estudante de Ciência da Computação na FIAP, focado e
 
 #education-entry(
   [
-    #strong[FIAP], Bacharelado em Ciências da Computação -- Semi-presencial, Paulista
+    #strong[FIAP], Bacharelado em Ciência da Computação -- Semi-presencial, Paulista
 
   ],
   [
@@ -138,19 +192,21 @@ Desenvolvedor Back-End e estudante de Ciência da Computação na FIAP, focado e
 
 == Habilidades
 
-#strong[Linguagens de Programação:] TypeScript, NodeJS, Python
+#strong[Linguagens de Programação:] TypeScript, Python, Rust
 
 #strong[Runtimes & Frameworks:] Node.js, Bun, Express, Discord.js, React
 
 #strong[Engenharia de Software:] Arquitetura em Camadas, Testes Unitários e REST API
 
-#strong[Infraestrutura & DevOps:] Docker, Docker Compose, CI\/CD, AWS Serverless
+#strong[Infraestrutura & DevOps:] Docker, Docker Compose, GitHub Actions (CI\/CD), AWS Serverless, Cloudflare Tunnel
 
-#strong[IoT & Eletrônica:] ESP32, Microcontroladores, Integração de Sensores
+#strong[Bancos de dados e ORMs:] PostgreSQL, MySQL, SQLite, Drizzle, Prisma
 
-#strong[Bancos de dados e ORMs:] MySQL, Postgres e Prisma
+== Idiomas
 
-#strong[Idiomas:] Inglês (B2), Mandarim (A1)
+- Inglês: intermediário-avançado (B2)
+
+- Mandarim: básico (A1)
 
 == Voluntariado
 
@@ -164,14 +220,14 @@ Desenvolvedor Back-End e estudante de Ciência da Computação na FIAP, focado e
 
   ],
   main-column-second-row: [
-    #summary[Durante o período de intercâmbio no México e em Taiwan, eu estive estudando espanhol e mandarim além de realizar trabalhos voluntários para causas sociais e conhecer novas pessoas e culturas.]
+    #summary[Intercâmbio no México e em Taiwan: estudo de espanhol e mandarim e trabalho voluntário em causas sociais.]
 
   ],
 )
 
 #regular-entry(
   [
-    #strong[Trainee do Rotex São Paulo]
+    #strong[Membro do Rotex 4563]
 
   ],
   [
@@ -179,43 +235,7 @@ Desenvolvedor Back-End e estudante de Ciência da Computação na FIAP, focado e
 
   ],
   main-column-second-row: [
-    #summary[O Rotex é uma organização internacional formada por jovens que já participaram do Programa de Intercâmbio da Juventude do Rotary (rebounds). Eles atuam como voluntários para auxiliar no funcionamento do intercâmbio, focando em dar suporte aos intercambistas que estão no país.]
-
-  ],
-)
-
-== Projetos
-
-#regular-entry(
-  [
-    #strong[IA para reconhecimento de digitos escritos a mão]
-
-  ],
-  [
-    Jan 2026
-
-  ],
-  main-column-second-row: [
-    
-
-    #link("https://github.com/carvalinh0/handwrite-digit-recognition")[github.com\/carvalinh0\/handwrite-digit-recognition]
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Cliente não oficial do Youtube Music com integração com Discord e ferramentas de livestreams]
-
-  ],
-  [
-    Jan 2025
-
-  ],
-  main-column-second-row: [
-    
-
-    #link("https://github.com/carvalinh0/youtube-music")[github.com\/carvalinh0\/youtube-music]
+    #summary[Suporte voluntário a intercambistas do Programa de Intercâmbio da Juventude do Rotary no Brasil.]
 
   ],
 )

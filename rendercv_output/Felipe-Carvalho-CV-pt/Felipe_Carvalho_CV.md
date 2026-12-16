@@ -7,76 +7,81 @@
 
 
 # Sobre mim
-Desenvolvedor Back-End e estudante de Ciência da Computação na FIAP, focado em entregar soluções tecnológicas que geram impacto real para o negócio. Tenho forte atuação com TypeScript, Node.js e Python, unindo a visão de produto com boas práticas de engenharia de software como arquitetura de software e testes unitários.
+Desenvolvedor Back-End e estudante de Ciência da Computação na FIAP, focado em soluções que geram impacto real para o negócio. Tenho inglês intermediário-avançado (B2) e atuo com TypeScript, Node.js/Bun, Rust e Python, com arquitetura em camadas, testes automatizados e desenvolvimento assistido por agentes de IA.
 
 # Experiência
-## **Community Manager**, FIAP -- Remote
+## **Desenvolvedor & Community Manager**, FIAP -- Remoto
 
 Jun 2025 – presente
 
-- Desenvolvimento de Automações (TypeScript + JavaScript): Identifiquei um alto volume de trabalho manual na gestão de eventos da equipe. Desenvolvi uma integração completa ponta a ponta utilizando TypeScript e Node.js, permitindo a criação e gestão automatizada de eventos com apenas um clique. A solução eliminou o trabalho manual de entrada de dados e economizou 57 horas mensais de trabalho operacional.
+- Automação de cadastro de lives (TypeScript + Bun + Zod): o cadastro de eventos da equipe exigia muito trabalho manual. Para automatizá-lo, desenvolvi uma integração ponta a ponta com Zoom, Google Agenda e Discord, com validação de dados e rollback automático em caso de falha. O cadastro passou a ser feito com um clique, economizando 57 horas mensais.
 
-- Desenvolvimento de Plataforma de Gestão (React + AWS Serverless + TypeScript): Desenvolvi um site ponta a ponta focado na automação de registro de horas dos professores. Projetei a interface de cadastro e criei o backend para a geração automatizada de relatórios de pagamentos, eliminando erros manuais de cálculo e reduzindo o tempo de cadastro e fechamento da folha de pagamentos pela equipe responsável.
+- Bot corporativo para Discord (TypeScript + Discord.js + PostgreSQL): a equipe de CMs da Pós Tech repetia manualmente rotinas de turmas, eventos e enquetes. Criei um bot com comandos, webhooks, tarefas agendadas e migrations com Drizzle ORM, que eliminou múltiplos processos manuais recorrentes. Hoje está em 26 servidores, que somam mais de 20 mil alunos.
 
-- Desenvolvimento de Bot (TypeScript + Prisma + Bun): Desenvolvi um bot corporativo para a automação de fluxos operacionais da equipe de CMs (Community Managers) da Pós Tech. Implementei o projeto em TypeScript no ecossistema Bun, com Prisma ORM, controle de migrations e arquitetura de camadas. A solução eliminou múltiplos processos manuais recorrentes da equipe e garantiu alta manutenibilidade do código para futuras features.
+- Migração de fluxos n8n para serviços próprios (Bun + Docker): para levar para código o cadastro de lives e o relatório de NPS, criei serviços com testes automatizados, um gerenciador central de credenciais (OAuth do Google e Zoom) e o envio quinzenal de um dashboard de NPS por e-mail, orquestrados com Docker Compose e Cloudflare Tunnel.
+
+- Plataforma de registro de horas (React + AWS Serverless + TypeScript): o registro de horas dos professores e o fechamento de pagamentos estavam sujeitos a erros de cálculo. Desenvolvi a interface e o back-end que gera os relatórios de pagamento, eliminando os erros manuais e reduzindo o tempo de cadastro e fechamento.
+
+
+
+# Projetos
+## **[Envy — gerenciador de segredos para projetos (Rust)](https://github.com/carvalinh0/envy)**
+
+CLI que mantém valores do .env em um cofre criptografado, com validação de tipos e servidor para times com criptografia ponta a ponta. Publicado no crates.io, com revisão de segurança conduzida por mim e decisões de arquitetura registradas em ADRs.
+
+
+
+## **[Spacejunk — analisador de uso de disco (Rust)](https://github.com/carvalinh0/spacejunk)**
+
+Aplicação de terminal que exibe o uso do disco em tempo real, distribuída via crates.io e Microsoft Store. Desenvolvida com agentes de IA: defini requisitos, como varredura em tempo real, e conduzi a publicação.
+
+
+
+## **[Spectrack — monitor de desempenho para Windows (Rust)](https://github.com/carvalinh0/spectrack)**
+
+Overlay de FPS, frame times e sensores de CPU/GPU sem injeção no processo do jogo, com instalador próprio. Desenvolvido com agentes de IA.
+
+
+
+## **[IA para reconhecimento de dígitos escritos à mão](https://github.com/carvalinh0/handwrite-digit-recognition)**
 
 
 
 # Formação acadêmica
-## **FIAP**, Bacharelado em Ciências da Computação -- Semi-presencial, Paulista
+## **FIAP**, Bacharelado em Ciência da Computação -- Semi-presencial, Paulista
 Fev 2025 – presente
 
 
 
 # Habilidades
-**Linguagens de Programação:** TypeScript, NodeJS, Python
+**Linguagens de Programação:** TypeScript, Python, Rust
 
 **Runtimes & Frameworks:** Node.js, Bun, Express, Discord.js, React
 
 **Engenharia de Software:** Arquitetura em Camadas, Testes Unitários e REST API
 
-**Infraestrutura & DevOps:** Docker, Docker Compose, CI/CD, AWS Serverless
+**Infraestrutura & DevOps:** Docker, Docker Compose, GitHub Actions (CI/CD), AWS Serverless, Cloudflare Tunnel
 
-**IoT & Eletrônica:** ESP32, Microcontroladores, Integração de Sensores
+**Bancos de dados e ORMs:** PostgreSQL, MySQL, SQLite, Drizzle, Prisma
 
-**Bancos de dados e ORMs:** MySQL, Postgres e Prisma
+# Idiomas
+- Inglês: intermediário-avançado (B2)
 
-**Idiomas:** Inglês (B2), Mandarim (A1)
+- Mandarim: básico (A1)
 
 # Voluntariado
 ## **Voluntário do Rotary International (Intercâmbio)**
 
 Ago 2023 – Out 2024
 
-Durante o período de intercâmbio no México e em Taiwan, eu estive estudando espanhol e mandarim além de realizar trabalhos voluntários para causas sociais e conhecer novas pessoas e culturas.
+Intercâmbio no México e em Taiwan: estudo de espanhol e mandarim e trabalho voluntário em causas sociais.
 
 
 
-## **Trainee do Rotex São Paulo**
+## **Membro do Rotex 4563**
 
 Fev 2026 – presente
 
-O Rotex é uma organização internacional formada por jovens que já participaram do Programa de Intercâmbio da Juventude do Rotary (rebounds). Eles atuam como voluntários para auxiliar no funcionamento do intercâmbio, focando em dar suporte aos intercambistas que estão no país.
-
-
-
-# Projetos
-## **IA para reconhecimento de digitos escritos a mão**
-
-Jan 2026
-
-
-
-[github.com/carvalinh0/handwrite-digit-recognition](https://github.com/carvalinh0/handwrite-digit-recognition)
-
-
-
-## **Cliente não oficial do Youtube Music com integração com Discord e ferramentas de livestreams**
-
-Jan 2025
-
-
-
-[github.com/carvalinh0/youtube-music](https://github.com/carvalinh0/youtube-music)
+Suporte voluntário a intercambistas do Programa de Intercâmbio da Juventude do Rotary no Brasil.
 
 

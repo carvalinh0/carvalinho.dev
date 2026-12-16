@@ -6,7 +6,7 @@
   name: "Felipe Carvalho",
   title: "Felipe Carvalho - CV",
   footer: context { [#emph[Felipe Carvalho -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Oct 2026] ],
+  top-note: [ #emph[Last updated in Dec 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "a4",
@@ -49,9 +49,9 @@
   links-show-external-link-icon: false,
   header-alignment: center,
   header-photo-width: 3.5cm,
-  header-space-below-name: 0.7cm,
-  header-space-below-headline: 0.7cm,
-  header-space-below-connections: 0.7cm,
+  header-space-below-name: 0.4cm,
+  header-space-below-headline: 0.4cm,
+  header-space-below-connections: 0.4cm,
   header-connections-hyperlink: true,
   header-connections-show-icons: false,
   header-connections-display-urls-instead-of-usernames: true,
@@ -59,11 +59,11 @@
   header-connections-space-between-connections: 0.5cm,
   section-titles-type: "with_full_line",
   section-titles-line-thickness: 0.5pt,
-  section-titles-space-above: 0.5cm,
-  section-titles-space-below: 0.3cm,
+  section-titles-space-above: 0.3cm,
+  section-titles-space-below: 0.2cm,
   sections-allow-page-break: true,
   sections-space-between-text-based-entries: 0.15cm,
-  sections-space-between-regular-entries: 0.42cm,
+  sections-space-between-regular-entries: 0.22cm,
   entries-date-and-location-width: 4.15cm,
   entries-side-space: 0cm,
   entries-space-between-columns: 0.1cm,
@@ -80,8 +80,8 @@
   entries-highlights-space-between-bullet-and-text: 0.3em,
   date: datetime(
     year: 2026,
-    month: 10,
-    day: 1,
+    month: 12,
+    day: 16,
   ),
 )
 
@@ -98,13 +98,13 @@
 
 == About Me
 
-Back-End Developer and Computer Science student at FIAP, focused on delivering technology solutions that drive real business impact. I have strong experience with TypeScript, Node.js, and Python, combining product vision with software engineering best practices such as software architecture and unit testing.
+Back-End Developer and Computer Science student at FIAP, focused on solutions that drive real business impact. I have upper-intermediate English (B2) and work with TypeScript, Node.js\/Bun, Rust and Python, using layered architecture, automated testing and AI-agent-assisted development.
 
 == Experience
 
 #regular-entry(
   [
-    #strong[Community Manager], FIAP -- Remote
+    #strong[Developer & Community Manager], FIAP -- Remote
 
   ],
   [
@@ -112,12 +112,66 @@ Back-End Developer and Computer Science student at FIAP, focused on delivering t
 
   ],
   main-column-second-row: [
-    - Automation Development (TypeScript + JavaScript): Identified a high volume of manual work in event management for the team. Developed an end-to-end integration using TypeScript and Node.js, enabling automated event creation and management with a single click. The solution eliminated manual data entry and saved 57 hours of monthly operational work.
+    - Live event registration automation (TypeScript + Bun + Zod): registering the team's events took heavy manual work. To automate it, I built an end-to-end integration with Zoom, Google Calendar and Discord, with input validation and automatic rollback on failure. Registration became a single click, saving 57 hours per month.
 
-    - Management Platform Development (React + AWS Serverless + TypeScript): Built an end-to-end web application focused on automating professor hour registration. Designed the registration interface and created the backend for automated payroll report generation, eliminating manual calculation errors and reducing registration and payroll processing time for the responsible team.
+    - Corporate Discord bot (TypeScript + Discord.js + PostgreSQL): the Pós Tech community team repeated class, event and poll routines by hand. I built a bot with commands, webhooks, scheduled jobs and Drizzle ORM migrations that eliminated multiple recurring manual processes. It now runs on 26 servers with over 20,000 students combined.
 
-    - Bot Development (TypeScript + Prisma + Bun): Developed a corporate bot to automate operational workflows for the Pós Tech Community Management team. Implemented the project in TypeScript within the Bun ecosystem using Prisma ORM, migration control, and layered architecture. The solution eliminated multiple recurring manual processes and ensured high code maintainability for future features.
+    - Migration from n8n workflows to in-house services (Bun + Docker): to move event registration and NPS reporting into code, I built services with automated tests, a central credential manager (Google OAuth and Zoom) and a twice-monthly NPS dashboard sent by email, orchestrated with Docker Compose and Cloudflare Tunnel.
 
+    - Hour logging platform (React + AWS Serverless + TypeScript): professor hour registration and payroll closing were prone to calculation errors. I built the interface and the back-end that generates payroll reports, eliminating manual errors and reducing registration and closing time.
+
+  ],
+)
+
+== Projects
+
+  #regular-entry(
+  [
+    #strong[#link("https://github.com/carvalinh0/envy")[Envy — secrets manager for projects (Rust)]]
+
+  ],
+  [
+  ],
+  main-column-second-row: [
+    #summary[CLI that keeps .env values in an encrypted vault, with type validation and an end-to-end encrypted team server. Published on crates.io, with a security review I led and architecture decisions recorded as ADRs.]
+
+  ],
+)
+
+  #regular-entry(
+  [
+    #strong[#link("https://github.com/carvalinh0/spacejunk")[Spacejunk — disk usage analyzer (Rust)]]
+
+  ],
+  [
+  ],
+  main-column-second-row: [
+    #summary[Terminal app showing disk usage live, distributed through crates.io and the Microsoft Store. Built with AI agents: I defined requirements, such as live scanning, and led the publishing.]
+
+  ],
+)
+
+  #regular-entry(
+  [
+    #strong[#link("https://github.com/carvalinh0/spectrack")[Spectrack — Windows performance monitor (Rust)]]
+
+  ],
+  [
+  ],
+  main-column-second-row: [
+    #summary[Overlay for FPS, frame times and CPU\/GPU sensors with no injection into the game process, with its own installer. Built with AI agents.]
+
+  ],
+)
+
+  #regular-entry(
+  [
+    #strong[#link("https://github.com/carvalinh0/handwrite-digit-recognition")[AI for Handwritten Digit Recognition]]
+
+  ],
+  [
+  ],
+  main-column-second-row: [
   ],
 )
 
@@ -138,19 +192,21 @@ Back-End Developer and Computer Science student at FIAP, focused on delivering t
 
 == Skills
 
-#strong[Programming Languages:] TypeScript, NodeJS, Python
+#strong[Programming Languages:] TypeScript, Python, Rust
 
 #strong[Runtimes & Frameworks:] Node.js, Bun, Express, Discord.js, React
 
 #strong[Software Engineering:] Layered Architecture, Unit Testing, REST API
 
-#strong[Infrastructure & DevOps:] Docker, Docker Compose, CI\/CD, AWS Serverless
+#strong[Infrastructure & DevOps:] Docker, Docker Compose, GitHub Actions (CI\/CD), AWS Serverless, Cloudflare Tunnel
 
-#strong[IoT & Electronics:] ESP32, Microcontrollers, Sensor Integration
+#strong[Databases & ORMs:] PostgreSQL, MySQL, SQLite, Drizzle, Prisma
 
-#strong[Databases & ORMs:] MySQL, Postgres, Prisma
+== Languages
 
-#strong[Languages:] English (B2), Mandarin (A1)
+- English: upper-intermediate (B2)
+
+- Mandarin: beginner (A1)
 
 == Volunteering
 
@@ -164,14 +220,14 @@ Back-End Developer and Computer Science student at FIAP, focused on delivering t
 
   ],
   main-column-second-row: [
-    #summary[During my exchange program in Mexico and Taiwan, I studied Spanish and Mandarin while engaging in volunteer work for social causes and connecting with diverse cultures and people.]
+    #summary[Exchange program in Mexico and Taiwan: studied Spanish and Mandarin and volunteered for social causes.]
 
   ],
 )
 
 #regular-entry(
   [
-    #strong[Rotex São Paulo Trainee]
+    #strong[Rotex 4563 Member]
 
   ],
   [
@@ -179,43 +235,7 @@ Back-End Developer and Computer Science student at FIAP, focused on delivering t
 
   ],
   main-column-second-row: [
-    #summary[Rotex is an international organization of young individuals who have participated in the Rotary Youth Exchange Program (rebounds). Members volunteer to assist exchange operations, focusing on supporting inbound exchange students in the country.]
-
-  ],
-)
-
-== Projects
-
-#regular-entry(
-  [
-    #strong[AI for Handwritten Digit Recognition]
-
-  ],
-  [
-    Jan 2026
-
-  ],
-  main-column-second-row: [
-    
-
-    #link("https://github.com/carvalinh0/handwrite-digit-recognition")[github.com\/carvalinh0\/handwrite-digit-recognition]
-
-  ],
-)
-
-#regular-entry(
-  [
-    #strong[Unofficial YouTube Music Client with Discord Integration and Livestream Tools]
-
-  ],
-  [
-    Jan 2025
-
-  ],
-  main-column-second-row: [
-    
-
-    #link("https://github.com/carvalinh0/youtube-music")[github.com\/carvalinh0\/youtube-music]
+    #summary[Volunteer support for inbound students of the Rotary Youth Exchange Program in Brazil.]
 
   ],
 )
